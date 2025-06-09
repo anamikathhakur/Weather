@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+          integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <title>Weather Forcast </title>
+     <link rel="stylesheet" href="css/output.css" />
+</head>
+
+<body>
+     <div id="main" class="bg-sky-700 w-[100%] h-[100vh] flex justify-center items-center">
+          <div id="home"
+               class="bg-amber-50 backdrop-blur-md  p-[10px] w-[350px] h-[90%] rounded-xl sm:w-[320px] flex flex-col justify-center items-center gap-[60px] ">
+               <img class="w-[55%] mt-[30px] "
+                    src="https://freesvg.org/img/sivvus_weather_symbols_4.png" />
+
+               <div class="flex flex-col justify-center pl-[10px] text-black gap-[20px]">
+                    <h2 class="text-4xl font-[600]"> <span class="text-blue-500 font-[800]">Weather</span> Forecast</h2>
+                    <p class="text-[13px] text-gray-500">The weather app provides real-time meteorological data, offering users
+                         accurate and up-to-date information </p>
+                    <button id="get_started" class="bg-blue-500 w-[130px] text-white font-[700] p-[7px] rounded-xl transition-all duration-300 ease-in-out hover:bg-amber-50 hover:text-black hover: border-2 hover:border-blue-500"> Get Started </button>
+               </div>
+
+          </div>
+
+          <div id="search"
+               class="hidden relative backdrop-blur-md bg-white p-[10px] w-[400px] h-[90%] rounded-xl sm:w-[320px]  flex-col  items-center gap-[30px] ">
+               <i id="back" class="absolute left-[25px] text-[20px] top-[40px] fa-solid fa-chevron-left"></i>
+               <h2 class="pt-[30px] font-[700] text-blue-950">Choose a city</h2>
+               <div class="flex relative w-[100%] flex-col">
+                    <input id="city" class="bg-blue-100 p-2 w-[100%] rounded-xl pl-[45px] border-0 outline-0"
+                         type="search" placeholder="Search a new city" />
+                    <i class="absolute left-[20px] top-[13px] fa-solid fa-magnifying-glass"></i>
+                    <span id="error" class="pl-[45px] pt-[10px] text-red-600"></span>
+               </div>
+
+               <div class="weather text-blue-950">
+              
+
+
+               </div>
+
+
+          </div>
+         <script src="js/config.js"></script>
+         <script src="js/script.js"></script>
+</body>
+
+</html>
